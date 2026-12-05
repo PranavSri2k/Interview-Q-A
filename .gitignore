@@ -1,0 +1,11 @@
+cat > .gitignore <<'EOF'
+.env
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
+static/docs/
+static/output/
+
+EOF
+touch static/.gitkeep
